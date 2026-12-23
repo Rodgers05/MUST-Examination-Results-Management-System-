@@ -37,6 +37,15 @@ frontend/*.before-*
 frontend/*.backup.*
 
 # Private key material and generated files
+# Student records and operational exports must never be committed
+*.csv
+**/*.csv
+*.tsv
+**/*.tsv
+*.xlsx
+**/*.xlsx
+*.xls
+**/*.xls
 *.pem
 *.key
 *.p12
